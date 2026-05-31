@@ -4,5 +4,12 @@
     "lucide-react": "^1.11.0",
     "react-router-dom": "^7.14.2",
     "recharts": "^3.8.1"
-  }
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  },
+  "scripts": {
+    "deploy": "gh-pages -d dist"
+  },
+  "homepage": "https://drnaj.github.io/fava-app"
 }
